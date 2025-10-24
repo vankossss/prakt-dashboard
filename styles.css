@@ -1,0 +1,325 @@
+:root {
+    --blue: hsl(246, 80%, 60%);
+    --light-red-work: hsl(15, 100%, 70%);
+    --soft-blue-play: hsl(195, 74%, 62%);
+    --light-red-study: hsl(348, 100%, 68%);
+    --lime-green-exercise: hsl(145, 58%, 55%);
+    --violet-social: hsl(264, 64%, 52%);
+    --soft-orange-self-care: hsl(43, 84%, 65%);
+
+    --very-dark-blue: hsl(226, 43%, 10%);
+    --dark-blue: hsl(235, 46%, 20%);
+    --desaturated-blue: hsl(235, 45%, 61%);
+    --pale-blue: hsl(236, 100%, 87%);
+
+    --card-border-radius: 15px;
+    --content-border-radius: 13px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Rubik', sans-serif;
+    background-color: var(--very-dark-blue);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 70px 20px;
+}
+
+.dashboard-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1110px;
+    width: 100%;
+}
+
+.user-card {
+    grid-row: span 2;
+    background-color: var(--dark-blue);
+    border-radius: var(--card-border-radius);
+    display: flex;
+    flex-direction: column;
+}
+
+.user-info {
+    background-color: var(--blue);
+    border-radius: var(--card-border-radius);
+    padding: 35px 30px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.user-avatar {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin-bottom: 40px;
+}
+
+.report-for {
+    color: var(--pale-blue);
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+
+.user-name {
+    font-size: 2.5rem;
+    font-weight: 300;
+    line-height: 1.2;
+}
+
+.timeframe-selector ul {
+    list-style: none;
+    padding: 28px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.timeframe-selector li button {
+    background: none;
+    border: none;
+    color: var(--desaturated-blue);
+    font-family: inherit;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: color 0.2s ease;
+    padding: 0;
+    text-align: left;
+}
+
+.timeframe-selector li button:hover {
+    color: white;
+}
+
+.timeframe-selector li button.active {
+    color: white;
+    font-weight: 400;
+}
+
+.activity-card {
+    background-color: var(--dark-blue);
+    border-radius: var(--card-border-radius);
+    overflow: hidden;
+    padding-top: 45px;
+    background-repeat: no-repeat;
+    background-position: top -10px right 15px;
+    position: relative;
+    min-height: 244px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-content {
+    background-color: var(--dark-blue);
+    border-radius: var(--content-border-radius);
+    padding: 28px 30px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin-top: auto;
+    position: relative;
+    z-index: 1;
+    border-top-left-radius: var(--content-border-radius);
+    border-top-right-radius: var(--content-border-radius);
+}
+
+
+.card-content:hover {
+    background-color: hsl(236, 41%, 34%);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.activity-title {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.ellipsis {
+    background: none;
+    border: none;
+    color: var(--pale-blue);
+    font-family: inherit;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 5px;
+    font-weight: bold;
+}
+
+.ellipsis:hover {
+    color: white;
+}
+
+.time-info {
+    display: block;
+}
+
+.current-hours {
+    font-size: 3.5rem;
+    font-weight: 300;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.previous-hours {
+    color: var(--pale-blue);
+    font-size: 0.95rem;
+    display: block;
+}
+
+.activity-робота {
+    background-color: var(--light-red-work);
+}
+.activity-гра-у-відеоігри {
+    background-color: var(--soft-blue-play);
+}
+.activity-навчання {
+    background-color: var(--light-red-study);
+}
+.activity-тренування {
+    background-color: var(--lime-green-exercise);
+}
+.activity-спілкування {
+    background-color: var(--violet-social);
+}
+.activity-піклування-про-себе {
+    background-color: var(--soft-orange-self-care);
+}
+
+
+@media (max-width: 950px) {
+    .dashboard-container {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 600px;
+    }
+    .user-card {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .user-info {
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+        padding: 30px;
+        flex-grow: 0;
+    }
+
+    .user-avatar {
+        width: 70px;
+        height: 70px;
+        margin-bottom: 0;
+    }
+
+    .user-name {
+        font-size: 1.8rem;
+    }
+
+    .timeframe-selector ul {
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 20px 30px;
+    }
+
+    .activity-card {
+       min-height: 200px;
+    }
+
+    .current-hours {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 50px 20px;
+    }
+    .dashboard-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .user-card {
+        grid-column: auto;
+    }
+
+    .user-info {
+        padding: 25px;
+        gap: 15px;
+    }
+
+    .user-avatar {
+        width: 65px;
+        height: 65px;
+    }
+
+    .user-name {
+        font-size: 1.5rem;
+    }
+
+    .timeframe-selector ul {
+        justify-content: space-between;
+        padding: 20px 25px;
+    }
+
+    .timeframe-selector li button {
+        font-size: 1rem;
+    }
+
+    .activity-card {
+        min-height: 160px;
+        background-position: top -6px right 15px;
+        padding-top: 35px;
+    }
+
+    .card-content {
+       padding: 20px 25px;
+    }
+
+
+     .time-info {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .current-hours {
+        font-size: 1.9rem;
+        margin-bottom: 0;
+    }
+
+    .previous-hours {
+        font-size: 0.9rem;
+    }
+
+    .card-header {
+        margin-bottom: 8px;
+    }
+}
+
+.error-message {
+    color: var(--light-red-study);
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 20px;
+    background-color: var(--dark-blue);
+    border-radius: var(--card-border-radius);
+}

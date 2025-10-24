@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель для слідкування за часом</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="dashboard-container">
+        <div class="user-card">
+            <div class="user-info">
+                <img src="assets/images/avatar_male.png" alt="Аватарка" class="user-avatar">
+                <div>
+                    <p class="report-for">Опис на</p>
+                    <h1 class="user-name">Іван Жуков</h1>
+                </div>
+            </div>
+            <nav class="timeframe-selector">
+                <ul>
+                    <li><button type="button" data-timeframe="daily" class="active">Щодня</button></li>
+                    <li><button type="button" data-timeframe="weekly">Щонеделі</button></li>
+                    <li><button type="button" data-timeframe="monthly">Щомісяця</button></li>
+                 </ul>
+            </nav>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

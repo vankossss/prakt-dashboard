@@ -1,0 +1,104 @@
+[
+  {
+    "title": "Робота",
+    "timeframes": {
+      "daily": {
+        "current": 8,
+        "previous": 6
+      },
+      "weekly": {
+        "current": 42,
+        "previous": 38
+      },
+      "monthly": {
+        "current": 119,
+        "previous": 110
+      }
+    }
+  },
+  {
+    "title": "Гра у відеоігри",
+    "timeframes": {
+      "daily": {
+        "current": 3,
+        "previous": 4
+      },
+      "weekly": {
+        "current": 11,
+        "previous": 14
+      },
+      "monthly": {
+        "current": 32,
+        "previous": 37
+      }
+    }
+  },
+  {
+    "title": "Навчання",
+    "timeframes": {
+      "daily": {
+        "current": 4,
+        "previous": 4
+      },
+      "weekly": {
+        "current": 12,
+        "previous": 12
+      },
+      "monthly": {
+        "current": 48,
+        "previous": 48
+      }
+    }
+  },
+  {
+    "title": "Тренування",
+    "timeframes": {
+      "daily": {
+        "current": 2,
+        "previous": 2
+      },
+      "weekly": {
+        "current": 4,
+        "previous": 5
+      },
+      "monthly": {
+        "current": 11,
+        "previous": 18
+      }
+    }
+  },
+  {
+    "title": "Спілкування",
+    "timeframes": {
+      "daily": {
+        "current": 1,
+        "previous": 3
+      },
+      "weekly": {
+        "current": 5,
+        "previous": 10
+      },
+      "monthly": {
+        "current": 21,
+        "previous": 23
+      }
+    }
+  },
+  {
+    "title": "Піклування про себе",
+    "timeframes": {
+      "daily": {
+        "current": 0,
+        "previous": 1
+      },
+      "weekly": {
+        "current": 2,
+        "previous": 2
+      },
+      "monthly": {
+        "current": 7,
+        "previous": 11
+      }
+    }
+  }
+]
